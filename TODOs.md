@@ -1,1 +1,1 @@
-[ ] Getting Started Revamp
+[x] Getting Started Revamp
